@@ -1,0 +1,267 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+
+    /* font-optical-sizing: auto;
+    font-weight: 700; */
+    /* font-style: normal;
+    line-height: 40px; */
+}
+
+.hero {
+    text-align: center;
+    width: 90%;
+    margin: auto;
+}
+
+.hero-content {
+    display: inline-block;
+    width: 40%;
+    font-size: xx-large;
+    align-items: center;
+    text-align: left;
+}
+
+p {
+    color: rgba(4, 4, 49, 0.675);
+    font-size: 20px;
+}
+
+.hero-img {
+    display: inline-block;
+    width: 25%;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.btn1 {
+    background-color: rgb(4, 4, 49);
+    color: white;
+    border-radius: 10px;
+    height: 70px;
+    width: 200px;
+    font-size: large;
+}
+
+.btn2 {
+    color: rgb(4, 4, 49);
+    background-color: white;
+    border-radius: 10px;
+    border-color: darkgrey;
+    height: 70px;
+    width: 200px;
+    font-size: large;
+}
+
+.Why-Choose-Us {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+.title p {
+    width: 60%;
+    margin: auto;
+}
+
+.card {
+    text-align: center;
+    width: 27%;
+    display: inline-block;
+    border-radius: 10%;
+    margin-left: 20px;
+    height: 300px;
+}
+
+.box1 {
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10%;
+
+}
+
+.box2 {
+    width: 70px;
+    height: 70px;
+    background-color: green;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10%;
+}
+
+.box3 {
+    width: 70px;
+    height: 70px;
+    background-color: rgb(168, 4, 213);
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10%;
+}
+
+.c1 {
+    background-color: rgba(79, 140, 206, 0.188);
+}
+
+.c2 {
+    background-color: rgba(92, 177, 92, 0.204);
+}
+
+.c3 {
+    background-color: rgba(221, 160, 221, 0.185);
+
+}
+
+.benefit-cards p {
+    font-size: smaller;
+    padding-top: 10px;
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+.box11 {
+
+    width: 33px;
+    height: 33px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10%;
+    display: inline-block;
+    margin-top: 17px;
+}
+
+.box22 {
+    width: 33px;
+    height: 33px;
+    background-color: rgb(255, 255, 255);
+    margin: auto;
+    border-radius: 50%;
+    display: inline-block;
+    margin-top: 17px;
+}
+.more-benefit {
+    text-align: center;
+    width: 90%;
+    margin: auto;
+    
+}
+
+.content {
+    display: inline-block;
+    width: 35%;
+    text-align: left;
+    padding-left: 40px;
+}
+.content h3{
+    font-weight: 500;
+}
+.image {
+    float: left;
+    width: 40%;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.clr-fix{
+    clear: both;
+}
+.image img{
+    border-radius: 10%;
+}
+.content p{
+    font-size: medium;
+}
+.item{
+    border-left: 4px solid  rgb(4, 4, 49);  
+  padding-left: 15px;
+}
+.testimonials{
+    background-color: #c7c7c71c;
+    width: 100%;
+    text-align: center; 
+    margin: auto;
+}
+
+.author-image{
+    float: left;
+    padding-right: 20px;
+}
+.author-image img{
+    border-radius: 50%;
+}
+.author-info{
+    text-align: left;
+    line-height: 10px;
+   padding-top: 5px;
+}
+.card-body{
+    text-align: left;
+}
+.cc1{
+    background-color: #e6edf5;
+  padding: 40px;
+  border-radius: 15px;
+  width: 350px;
+  border: 1px solid #c4d3ea;
+  height: 250px;
+
+  
+}
+.cc2{
+    background-color:rgba(92, 177, 92, 0.103);
+  padding: 40px;
+  border-radius: 15px;
+  width: 350px;
+  border: 1px solid #c4eac9;
+  height: 250px;
+}
+.cc3{
+    background-color: rgba(221, 160, 221, 0.095);
+  padding: 40px;
+  border-radius: 15px;
+  width: 350px;
+  border: 1px solid #d4c4ea;
+  height: 250px;
+}
+.statistics{
+    width: 80%;
+    height: 200px;
+    border-radius: 20px;
+    background-color: #e6edf5c5;
+    border:1px solid rgba(190, 241, 241, 0.542);
+    margin: auto;
+    text-align: center;
+    margin-top: 40px;
+}
+.st{
+    float: left;
+    margin-left: 60px;
+     padding: 30px 50px 30px 50px;
+     margin-bottom: 60px;
+}
+.membership-form{
+    margin: auto;
+    text-align: center;
+    width: 100%;
+   
+}
+.title2{
+    margin-bottom: 40px;
+}
+ .title2 p{
+    width: 50%;
+   margin: auto;
+} 
+form{
+    background-color: #e6edf5c5;
+    width: 60%;
+    height: 300px;
+    margin: auto;
+}
+.footer{
+    background-color: rgb(10, 10, 57);
+}
